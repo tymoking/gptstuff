@@ -1,0 +1,10 @@
+# Never commit secrets or local env files
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
